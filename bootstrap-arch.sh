@@ -2,7 +2,7 @@
 set -euo pipefail
 
 root_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-dotfiles_repo="https://github.com/Qi-huanye/chezmoi_dotfile.git"
+dotfiles_repo="${DOTFILES_REPO:-https://github.com/Qi-huanye/chezmoi_dotfile.git}"
 
 dry_run=false
 assume_yes=false

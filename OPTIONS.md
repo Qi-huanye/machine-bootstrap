@@ -115,6 +115,12 @@
 https://github.com/Qi-huanye/chezmoi_dotfile.git
 ```
 
+如果 dotfiles 远端变了，可以运行时覆盖：
+
+```sh
+DOTFILES_REPO=https://github.com/Qi-huanye/NEW_REPO.git ./bootstrap-arch.sh --configs-only --yes
+```
+
 行为：
 
 - 如果 `~/.local/share/chezmoi` 已存在，执行 `chezmoi git pull -- --ff-only`。
